@@ -294,7 +294,7 @@ latency, cost, tool path and failures. There is no backward-compatibility contra
 shape changes, update the renderers and tests with it.
 
 The leaderboard is published at
-<https://alchemication.github.io/zdrowskit/evals/> by `marketing/build.py`,
+<https://alchemication.com/zdrowskit/evals/> by `marketing/build.py`,
 which re-renders it from `runs.jsonl` rather than copying the committed
 snapshot, so the published page is never the stale one. A push to `main` that
 touches any of the paths listed in `.github/workflows/pages.yml` redeploys it;

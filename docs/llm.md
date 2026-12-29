@@ -66,7 +66,7 @@ uv run python main.py models --profile anna
 `src/config.py` holds every default alongside the measurement that justified
 it — the `DEFAULT_*_MODEL` docstrings are the reasoning behind the current
 routing, not just its values. The [LLM evals](evals.md) and their
-[published leaderboard](https://alchemication.github.io/zdrowskit/evals/) are
+[published leaderboard](https://alchemication.com/zdrowskit/evals/) are
 the evidence used to compare routes.
 
 ## Configure a profile

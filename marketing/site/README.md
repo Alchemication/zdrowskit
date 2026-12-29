@@ -1,6 +1,6 @@
 # zdrowskit public site — source
 
-The landing page for <https://alchemication.github.io/zdrowskit/>. The docs and
+The landing page for <https://alchemication.com/zdrowskit/>. The docs and
 eval sections of that site are generated from `docs/` and
 `evals/leaderboard/runs.jsonl`, not stored here.
 
